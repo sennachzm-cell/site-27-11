@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+}
+html {
+    background-color:rgb(40, 40, 40);
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: aliceblue;
+    height: 80px;
+    border-radius: 2px;
+}

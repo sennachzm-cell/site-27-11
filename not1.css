@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+}
+html {
+    background-color:rgb(40, 40, 40);
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: aliceblue;
+    height: 80px;
+    border-radius: 2px;
+}
+.pai {
+    position: relative;
+}
+.bloco {
+    margin-top: -106vh;
+    margin-left: 120vh;
+    background-color: aliceblue;
+    width: 560px;
+    height: 499px;
+    border-radius: 5px;
+}
+.vertical {
+    text-align: justify;
+    font-family: Arial;
+    width: 65vh;
+    z-index: 100;
+    margin-top: -20vh;
+}
+.video {
+    margin-left: 5vh;
+    margin-top: 31px;
+}
+#forza {
+    border-radius: 10px;
+}
